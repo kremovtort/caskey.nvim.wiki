@@ -3,7 +3,6 @@ Config structure can be described with following type declarations:
 ```typescript
 class Node extends Opts, { [Lhs]: NodeF }, { [integer]: NodeF } {
   act?: Act,
-  desc?: string,
   name?: string,
   mode?: Mode | Mode[],
   mode_extend?: Mode | Mode[],
