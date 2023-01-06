@@ -1,1 +1,1 @@
-Welcome to the caskey.nvim wiki!
+* [Config structure](/Config-structure.md)
